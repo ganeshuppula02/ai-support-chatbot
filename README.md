@@ -2,7 +2,7 @@
 
 A customer support chatbot for any business. Upload the business's documents (FAQ, menu, policies) and customers can chat with an AI that answers **only from those documents**, **cites its sources**, and **suggests a human handoff** when it can't help.
 
-### 🚀 [Try the live demo](https://ai-resume-screener-ac5m.vercel.app)
+### 🚀 [Try the live demo](https://ai-support-chatbot-ganesh.vercel.app)
 
 Click **Load sample café**, then try the suggested questions.
 
