@@ -1,0 +1,11 @@
+{
+  "name": "ai-support-chatbot",
+  "version": "1.0.0",
+  "description": "RAG customer support chatbot that answers only from a business's own documents",
+  "type": "module",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "eval": "node evals/run.js"
+  },
+  "engines": { "node": ">=18" }
+}
